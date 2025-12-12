@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>Online Book Store</h1>
+        <nav>
+            <a href="index.html">Home</a> |
+            <a href="catalogue.html">Catalogue</a> |
+            <a href="login.html">Login</a> |
+            <a href="register.html">Register</a> |
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="banner">
+            <h2>Welcome to Our Book Store</h2>
+            <p>Find your favorite books at the best prices!</p>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Books</h2>
+            <div class="book-grid">
+                <div class="book-card">
+                    <p>Book 1</p>
+                    <p>$10</p>
+                    <button onclick="addToCart('Book 1', 10)">Add to Cart</button>
+                </div>
+                <div class="book-card">
+                    <p>Book 2</p>
+                    <p>$15</p>
+                    <button onclick="addToCart('Book 2', 15)">Add to Cart</button>
+                </div>
+                <div class="book-card">
+                    <p>Book 3</p>
+                    <p>$20</p>
+                    <button onclick="addToCart('Book 3', 20)">Add to Cart</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Online Book Store</p>
+    </footer>
+</body>
+</html>
+
